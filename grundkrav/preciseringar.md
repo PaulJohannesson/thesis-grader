@@ -22,7 +22,8 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Ink
 - Uppsatsen är skriven på ett och samma språk. Citat, källtitlar och vedertagna facktermer får återges på andra språk.
 
 ## G2 Källhänvisningar
-Pröva noga följande regler:
+För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Inkludera endast stora svagheter. 
+
 - Om det finns en källa som hänvisas till i uppsatsen och den inte finns i referenslistan, så är kravet inte uppfyllt.
 - Om det finns en post i referenslistan som inte motsvaras av en hänvisning i uppsatsen, så är kravet inte uppfyllt.
 - Om det finns poster som följer olika referensstilar, så är kravet inte uppfyllt.
