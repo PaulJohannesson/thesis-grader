@@ -21,7 +21,19 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 - Uppsatsen använder ett sakligt och precist språk. Talspråkliga uttryck, exempelvis ”grejen är” och ”jättebra”, undviks.
 - Uppsatsen är skriven på ett och samma språk. Citat, källtitlar och vedertagna facktermer får återges på andra språk.
 
-## G2 Källhänvisningar
+## G2 Forskningsetik
+För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
+
+- Det framgår vilka forskningsetiska aspekter som är relevanta för den aktuella undersökningen.
+- Det framgår vilka risker för skada, obehag eller andra negativa konsekvenser för deltagare och andra berörda som har identifierats och hur dessa risker har hanterats.
+- Om undersökningen involverar deltagare framgår det hur dessa har informerats om undersökningen, hur frivillighet har säkerställts och hur samtycke har inhämtats eller varför samtycke inte har inhämtats. Om samtycke inte använts ska det framgå vilken rättslig grund som istället använts.
+- Om undersökningen omfattar personuppgifter eller annan skyddsvärd information framgår det hur informationen har samlats in, lagrats, använts och skyddats mot obehörig åtkomst.
+- Det framgår hur hänsyn har tagits till berörda personers integritet vid redovisningen av undersökningens resultat, exempelvis vid återgivning av intervjucitat och beskrivningar av enskilda fall.
+- Om det finns intressekonflikter eller beroendeförhållanden som kan påverka undersökningen framgår det vilka dessa är och hur de har hanterats.
+- Det ska framgå vilka dokument, till exempel samtyckesformulär, som använts.
+- Om inga särskilda forskningsetiska åtgärder har bedömts vara nödvändiga framgår det varför.
+
+## G3 Källhänvisningar
 För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Inkludera endast stora svagheter. 
 
 - Om det finns en källa som hänvisas till i uppsatsen och den inte finns i referenslistan, så är kravet inte uppfyllt.
