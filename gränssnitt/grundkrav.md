@@ -12,9 +12,6 @@ Du ska till denna prompt bifoga fyra dokument:
 
 2 Grundkraven:  https://github.com/PaulJohannesson/thesis-grader/blob/main/grundkrav/formuleringar.md
 
-3 Preciseringarna:
-https://github.com/PaulJohannesson/thesis-grader/blob/main/grundkrav/preciseringar.md
-
-4 Spårpreciseringarna:
+3 Spårpreciseringarna:
 Det dokument i denna katalog som motsvarar det valda spåret,
 https://github.com/PaulJohannesson/thesis-grader/tree/main/grundkrav/sp%C3%A5rspecifika-preciseringar
