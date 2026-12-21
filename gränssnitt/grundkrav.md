@@ -5,8 +5,7 @@ https://github.com/PaulJohannesson/thesis-grader/blob/main/sp%C3%A5r.md
 
 När användaren har valt spår, så ska du be användaren att ladda upp ett dokument som innehåller en uppsats. 
 
-Du ska skicka en prompt till den valda språkmodellen med följande innehåll: “Du ska analysera den bifogade uppsatsen utifrån dokumenten Grundkraven, 
-Preciseringarna och Spårpreciseringarna.”
+Du ska skicka en prompt till den valda språkmodellen med följande innehåll: “Du ska analysera den bifogade uppsatsen utifrån dokumenten Grundkraven och Spårpreciseringarna.”
 Du ska till denna prompt bifoga fyra dokument: 
 
 1 Uppsatsen
