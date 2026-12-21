@@ -1,6 +1,6 @@
 # Grundkrav – preciseringar
 ## G1 Disposition, layout och språk
-För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Inkludera endast stora svagheter.
+För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. 
 ### Disposition och sammanhang
 
 - Läsaren kan med hjälp av rubrikerna hitta uppsatsens centrala delar, exempelvis syfte, metod, resultat och diskussion.
