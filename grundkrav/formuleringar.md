@@ -6,6 +6,10 @@ Uppsatsdokumentet ska skilja egna resonemang från uppgifter som häm tats från
 ## G2 Forskningsetik
 Det ska framgå hur forskningsetiska aspekter har hanterats.
 
+## G3 Redovisning av verktygsanvändning
+Det ska framgå vilken väsentlig användning av programvara och AI-verktyg som förekommit, inklusive verktygens funktion och omfattning. För
+verktyg som påverkat material, analys eller slutsatser ska det framgå hur resultaten har kontrollerats.
+
 ## G4 Disposition, layout och språk
 Uppsatsdokumentet ska ha ett akademiskt och professionellt språkbruk, präglat av saklighet och tydlighet. Layout och typografi ska vara
 genomarbetade, enhetliga och professionella. Uppsatsdokumentet ska följa den gemensamma uppsatsmallen.
