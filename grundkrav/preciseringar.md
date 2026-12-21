@@ -20,7 +20,15 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 - Det ska framgå vilka dokument, till exempel samtyckesformulär, som använts.
 - Om inga särskilda forskningsetiska åtgärder har bedömts vara nödvändiga framgår det varför.
 
+## G3 Redovisning av verktygsanvändning
+För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 
+- Det framgår vilka programvaror och AI-verktyg som har använts i väsentlig omfattning eller haft väsentlig betydelse för examensarbetet.
+- För varje sådant verktyg framgår det för vilka ändamål det har använts, exempelvis litteratursökning, datainsamling, transkribering, dataanalys, programmering, textgenerering eller språklig bearbetning.
+- Det framgår i vilka delar av undersökningen och i vilken omfattning respektive verktyg har använts.
+- Det framgår hur det som verktygen har producerat har använts, exempelvis om det har använts direkt, bearbetats eller tjänat som underlag för egna bedömningar och beslut.
+- För verktyg som har påverkat undersökningens material, analys eller slutsatser framgår det hur verktygens resultat har kontrollerats, exempelvis genom jämförelser med ursprungligt material, kontroll mot andra källor, manuella beräkningar eller testning.
+- Om kontrollerna har påvisat fel eller brister av betydelse för undersökningen framgår det hur dessa har hanterats.
 
 ## G4 Språklig behandling samt layout och typografi
 För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. 
