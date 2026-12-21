@@ -1,5 +1,28 @@
 # Grundkrav – preciseringar
-## G1 Disposition, layout och språk
+## G1 Källhänvisningar
+För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Inkludera endast stora svagheter. 
+
+- Om det finns en källa som hänvisas till i uppsatsen och den inte finns i referenslistan, så är kravet inte uppfyllt.
+- Om det finns en post i referenslistan som inte motsvaras av en hänvisning i uppsatsen, så är kravet inte uppfyllt.
+- Om det finns poster som följer olika referensstilar, så är kravet inte uppfyllt.
+- Om det finns en post i referenslistan som inte innehåller de uppgifter som referensstilen kräver, så är kravet inte uppfyllt.
+- Om det finns en post i referenslistan som inte stämmer överens med källan, så är kravet inte uppfyllt.
+
+## G2 Forskningsetik
+För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
+
+- Det framgår vilka forskningsetiska aspekter som är relevanta för den aktuella undersökningen.
+- Det framgår vilka risker för skada, obehag eller andra negativa konsekvenser för deltagare och andra berörda som har identifierats och hur dessa risker har hanterats.
+- Om undersökningen involverar deltagare framgår det hur dessa har informerats om undersökningen, hur frivillighet har säkerställts och hur samtycke har inhämtats eller varför samtycke inte har inhämtats. Om samtycke inte använts ska det framgå vilken rättslig grund som istället använts.
+- Om undersökningen omfattar personuppgifter eller annan skyddsvärd information framgår det hur informationen har samlats in, lagrats, använts och skyddats mot obehörig åtkomst.
+- Det framgår hur hänsyn har tagits till berörda personers integritet vid redovisningen av undersökningens resultat, exempelvis vid återgivning av intervjucitat och beskrivningar av enskilda fall.
+- Om det finns intressekonflikter eller beroendeförhållanden som kan påverka undersökningen framgår det vilka dessa är och hur de har hanterats.
+- Det ska framgå vilka dokument, till exempel samtyckesformulär, som använts.
+- Om inga särskilda forskningsetiska åtgärder har bedömts vara nödvändiga framgår det varför.
+
+
+
+## G4 Språklig behandling samt layout och typografi
 För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. 
 ### Disposition och sammanhang
 
@@ -21,31 +44,6 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 - Uppsatsen använder ett sakligt och precist språk. Talspråkliga uttryck, exempelvis ”grejen är” och ”jättebra”, undviks.
 - Uppsatsen är skriven på ett och samma språk. Citat, källtitlar och vedertagna facktermer får återges på andra språk.
 
-## G2 Forskningsetik
-För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 
-- Det framgår vilka forskningsetiska aspekter som är relevanta för den aktuella undersökningen.
-- Det framgår vilka risker för skada, obehag eller andra negativa konsekvenser för deltagare och andra berörda som har identifierats och hur dessa risker har hanterats.
-- Om undersökningen involverar deltagare framgår det hur dessa har informerats om undersökningen, hur frivillighet har säkerställts och hur samtycke har inhämtats eller varför samtycke inte har inhämtats. Om samtycke inte använts ska det framgå vilken rättslig grund som istället använts.
-- Om undersökningen omfattar personuppgifter eller annan skyddsvärd information framgår det hur informationen har samlats in, lagrats, använts och skyddats mot obehörig åtkomst.
-- Det framgår hur hänsyn har tagits till berörda personers integritet vid redovisningen av undersökningens resultat, exempelvis vid återgivning av intervjucitat och beskrivningar av enskilda fall.
-- Om det finns intressekonflikter eller beroendeförhållanden som kan påverka undersökningen framgår det vilka dessa är och hur de har hanterats.
-- Det ska framgå vilka dokument, till exempel samtyckesformulär, som använts.
-- Om inga särskilda forskningsetiska åtgärder har bedömts vara nödvändiga framgår det varför.
-
-## G3 Källhänvisningar
-För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Inkludera endast stora svagheter. 
-
-- Om det finns en källa som hänvisas till i uppsatsen och den inte finns i referenslistan, så är kravet inte uppfyllt.
-- Om det finns en post i referenslistan som inte motsvaras av en hänvisning i uppsatsen, så är kravet inte uppfyllt.
-- Om det finns poster som följer olika referensstilar, så är kravet inte uppfyllt.
-- Om det finns en post i referenslistan som inte innehåller de uppgifter som referensstilen kräver, så är kravet inte uppfyllt.
-- Om det finns en post i referenslistan som inte stämmer överens med källan, så är kravet inte uppfyllt.
-
-## G3 Tjosan
-För godkänt krävs att följande uppfylls:
-- Varje källa som hänvisas till i uppsatsen finns i referenslistan.
-- Varje post i referenslistan motsvaras av minst en hänvisning i uppsatsen.
-- Källhänvisningarna och referenslistan följer samma referensstil.
 - Varje referenspost innehåller de uppgifter som referensstilen kräver för den aktuella typen av källa.
 - Uppgifterna i varje referenspost stämmer överens med källan.
