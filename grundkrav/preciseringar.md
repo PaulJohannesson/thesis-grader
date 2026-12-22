@@ -7,6 +7,8 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande. Ink
 - Om det finns poster som följer olika referensstilar, så är kravet inte uppfyllt.
 - Om det finns en post i referenslistan som inte innehåller de uppgifter som referensstilen kräver, så är kravet inte uppfyllt.
 - Om det finns en post i referenslistan som inte stämmer överens med källan, så är kravet inte uppfyllt.
+- Varje referenspost innehåller de uppgifter som referensstilen kräver för den aktuella typen av källa.
+- Uppgifterna i varje referenspost stämmer överens med källan.
 
 ## G2 Forskningsetik
 För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
@@ -52,6 +54,21 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 - Uppsatsen använder ett sakligt och precist språk. Talspråkliga uttryck, exempelvis ”grejen är” och ”jättebra”, undviks.
 - Uppsatsen är skriven på ett och samma språk. Citat, källtitlar och vedertagna facktermer får återges på andra språk.
 
+## G4 Fristående sammanfattning
+### Innehåll
+- Det framgår vilket problem som ligger till grund för undersökningen och varför problemet är av betydelse.
+- Det framgår vad undersökningen syftar till att ta reda på eller åstadkomma.
+- Det framgår hur undersökningen i huvudsak har genomförts, exempelvis vilka metoder som har använts och vilket underlag undersökningen bygger på.
+- Undersökningens centrala resultat redovisas så konkret att läsaren kan förstå vad undersökningen har lett fram till.
+- Det framgår vilka huvudsakliga slutsatser som har dragits och vilket kunskapsbidrag undersökningen har gett.
 
-- Varje referenspost innehåller de uppgifter som referensstilen kräver för den aktuella typen av källa.
-- Uppgifterna i varje referenspost stämmer överens med källan.
+### Fristående karaktär
+- Sammanfattningen innehåller tillräcklig bakgrundsinformation för att läsaren ska kunna förstå problemet, undersökningen och dess resultat utan att behöva läsa andra delar av uppsatsen.
+- Ämnesspecifika begrepp och förkortningar som inte kan förutsättas vara kända för den avsedda läsaren förklaras.
+- Sammanfattningen innehåller inga hänvisningar till avsnitt, figurer, tabeller eller bilagor i uppsatsen som läsaren behöver ta del av för att förstå sammanfattningen.
+
+### Rättvisande bild av uppsatsen
+- Uppgifterna i sammanfattningen stämmer överens med vad som redovisas i uppsatsen i övrigt.
+- Sammanfattningen återger undersökningens huvudsakliga resultat och slutsatser utan att ge enskilda eller mindre betydelsefulla resultat ett oproportionerligt stort utrymme.
+- Resultatens säkerhet, räckvidd och betydelse överdrivs inte. Begränsningar som är väsentliga för att förstå resultaten och slutsatserna framgår.
+
