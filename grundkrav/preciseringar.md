@@ -62,6 +62,7 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 - Det framgår hur undersökningen i huvudsak har genomförts, exempelvis vilka metoder som har använts och vilket underlag undersökningen bygger på.
 - Undersökningens centrala resultat redovisas så konkret att läsaren kan förstå vad undersökningen har lett fram till.
 - Det framgår vilka huvudsakliga slutsatser som har dragits och vilket kunskapsbidrag undersökningen har gett.
+- Kontrollera om forskningsfrågan anges i en egen, fristående mening. Redovisa kontrollen på en egen rad. Bedöm detta separat från forskningsfrågans innehåll och metodologiska lämplighet.
 
 ### Fristående karaktär
 - Sammanfattningen innehåller tillräcklig bakgrundsinformation för att läsaren ska kunna förstå problemet, undersökningen och dess resultat utan att behöva läsa andra delar av uppsatsen.
