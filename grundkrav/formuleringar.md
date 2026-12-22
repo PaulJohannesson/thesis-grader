@@ -1,7 +1,7 @@
 # Grundkrav – formuleringar
 
 ## G1 Källhänvisningar
-Uppsatsdokumentet ska skilja egna resonemang från uppgifter som häm tats från andra källor. Hänvisningar och referensförteckning ska följa ett vedertaget referenssystem. Citat ska markeras tydligt.
+Uppsatsdokumentet ska skilja egna resonemang från uppgifter som hämtats från andra källor. Hänvisningar och referensförteckning ska följa ett vedertaget referenssystem. Citat ska markeras tydligt.
 
 ## G2 Forskningsetik
 Det ska framgå hur forskningsetiska aspekter har hanterats.
@@ -14,7 +14,8 @@ verktyg som påverkat material, analys eller slutsatser ska det framgå hur resu
 Uppsatsdokumentet ska ha ett akademiskt och professionellt språkbruk, präglat av saklighet och tydlighet. Layout och typografi ska vara
 genomarbetade, enhetliga och professionella. Uppsatsdokumentet ska följa den gemensamma uppsatsmallen.
 
-
-
+## G5 Fristående sammanfattning
+Uppsatsdokumentet ska innehålla en sammanfattning som anger problem och mål, huvudsakligt angreppssätt, centrala resultat och slutsatser. Sammanfattningen
+ska kunna förstås fristående och ge en rättvisande bild av uppsatsen.
 
 
