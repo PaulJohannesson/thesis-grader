@@ -58,6 +58,7 @@ För varje krav nedan, identifiera och beskriv svagheter i dess uppfyllande.
 ### Innehåll
 - Det framgår vilket problem som ligger till grund för undersökningen och varför problemet är av betydelse.
 - Det framgår vilken forskningsfråga som undersökningen ska besvara (eller vilket forskningsmål den ska uppnå).
+- Forskningsfrågan ska anges explicit med en egen mening.
 - Det framgår hur undersökningen i huvudsak har genomförts, exempelvis vilka metoder som har använts och vilket underlag undersökningen bygger på.
 - Undersökningens centrala resultat redovisas så konkret att läsaren kan förstå vad undersökningen har lett fram till.
 - Det framgår vilka huvudsakliga slutsatser som har dragits och vilket kunskapsbidrag undersökningen har gett.
