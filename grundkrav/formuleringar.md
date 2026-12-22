@@ -15,7 +15,6 @@ Uppsatsdokumentet ska ha ett akademiskt och professionellt språkbruk, präglat 
 genomarbetade, enhetliga och professionella. Uppsatsdokumentet ska följa den gemensamma uppsatsmallen.
 
 ## G5 Fristående sammanfattning
-Uppsatsdokumentet ska innehålla en sammanfattning som anger problem och mål, huvudsakligt angreppssätt, centrala resultat och slutsatser. Sammanfattningen
-ska kunna förstås fristående och ge en rättvisande bild av uppsatsen.
+Uppsatsdokumentet ska innehålla en fristående sammanfattning som anger problem, forskningsfråga, metodik, centrala resultat och slutsatser. Sammanfattningen ska kunna förstås fristående och ge en rättvisande bild av uppsatsen.
 
 
