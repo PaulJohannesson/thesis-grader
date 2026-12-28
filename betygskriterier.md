@@ -22,3 +22,11 @@
 **Nivå 2** För nivå 2 ska kraven för nivå 1 vara väl uppfyllda. Därutöver bildar forskningsdesignens olika delar en välmotiverad helhet. Centrala metodologiska val motiveras med stöd av metodlitteraturen och i förhållande till relevanta alternativ. Anpassningar under undersökningens gång är välgrundade. 
 
 **Nivå 3** För nivå 3 ska kraven för nivå 2 vara väl uppfyllda. Därutöver präglas undersökningens utformning och genomförande av särskild metodologisk skicklighet och självständighet. Detta kan exempelvis komma till uttryck i en kreativ och ändamålsenlig forskningsdesign, en skicklig hantering av metodologiska utmaningar eller särskilt väl genomtänkta åtgärder för att stärka resultatens tillförlitlighet.
+
+## 4 Resultat och analys
+
+**Nivå 1** För nivå 1 ska följande krav i huvudsak vara uppfyllda. Undersökningens resultat är relevanta för forskningsfrågan och redovisas tydligt, sakligt och sammanhängande. Underlaget är relevant och analysen är systematisk och ändamålsenlig. Centrala påståenden, tolkningar och ställningstaganden är välgrundade. Det är möjligt att följa och granska hur resultaten har tagits fram.
+
+**Nivå 2** För nivå 2 ska kraven för nivå 1 vara väl uppfyllda. Därutöver håller resultaten hög kvalitet med hänsyn till deras karaktär och avsedda funktion. Underlaget har den omfattning, bredd och det djup som behövs för att ge ett välgrundat svar på forskningsfrågan. Analysen utnyttjar underlagets möjligheter väl och präglas av djup och nyansering. Resultaten och analysen ger sammantaget en god grund för ett relevant kunskapsbidrag.
+
+**Nivå 3** För nivå 3 ska kraven för nivå 2 vara väl uppfyllda. Därutöver håller resultaten och analysen sammantaget särskilt hög kvalitet. Studenten visar prov på exempelvis framstående analytisk förmåga, teknisk skicklighet, kreativitet eller förmåga att hantera komplexa problem.
